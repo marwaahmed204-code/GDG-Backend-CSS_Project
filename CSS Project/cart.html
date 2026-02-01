@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="cart.css">
+</head>
+
+<body>
+
+    <div class="cart-container">
+        <div class="cart-title">
+            <div class="title-row">
+                <img src="imgs/cart_logo.png" alt="Cart Icon">
+                <span>Shopping Cart</span>
+            </div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="product-name">Cheesecake</td>
+                    <td>$12</td>
+                    <td>2</td>
+                    <td>$25.98</td>
+                </tr>
+                <tr>
+                    <td class="product-name">Latte Coffee</td>
+                    <td>$10.50</td>
+                    <td>1</td>
+                    <td>$10.50</td>
+                </tr>
+                <tr class="total-row">
+                    <td colspan="3">Cart Total</td>
+                    <td class="total-price">$36.48</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="checkout-btn">
+            <button onclick="location.href='checkout.html'">Proceed to Checkout</button>
+        </div>
+    </div>
+
+</body>
+
+</html>

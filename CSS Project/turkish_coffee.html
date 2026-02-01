@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Page</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #d2b592;
+        }
+
+        .product-container {
+            width: 70%;
+            margin: 70px auto;
+            background-color: #faddc5;
+            display: flex;
+            gap: 40px;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.4);
+        }
+
+        .product-image {
+            width: 30%;
+        }
+
+        .product-image img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .product-details {
+            width: 60%;
+        }
+
+        .product-details h1 {
+            margin: 0 0 2px;
+            font-size: 28px;
+            color: #333;
+        }
+
+        .category {
+            color: #777;
+            margin-bottom: 6px;
+            font-size: 14px;
+        }
+
+        .description {
+            color: #555;
+            font-size: 10px;
+            margin-bottom: 10px;
+        }
+
+        .add-to-cart {
+            background-color: #613313;
+            color: #fff;
+            border: none;
+            padding: 12px 30px;
+            font-style: italic;
+            font-size: 12px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .add-to-cart:hover {
+            background-color: #6e4324;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="product-container">
+        <div class="product-image">
+            <img src="imgs/turkish_coffee.png" alt="Product Image">
+        </div>
+
+        <div class="product-details">
+            <h1>Turkish Coffee</h1>
+            <div class="category">Coffee</div>
+            <div class="description">
+               Enjoy a rich and premium coffee experience made from carefully selected high-quality coffee beans.
+                This beverage offers a perfectly balanced flavor with a deep aroma and a smooth texture that delivers
+                 warmth and freshness in every sip.
+            </div>
+            <button onclick="location.href='cart.html'" class="add-to-cart">Add to Cart</button>
+        </div>
+    </div>
+
+</body>
+</html>
